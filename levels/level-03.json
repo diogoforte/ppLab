@@ -1,0 +1,107 @@
+{
+  "id": "level-03",
+  "name": "Gridlock",
+  "rows": 8,
+  "cols": 8,
+  "platforms": 5,
+  "buses": [
+    {
+      "id": 1,
+      "color": "yellow",
+      "capacity": 4,
+      "direction": "right",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": 2,
+      "color": "yellow",
+      "capacity": 4,
+      "direction": "right",
+      "row": 0,
+      "col": 2
+    },
+    {
+      "id": 3,
+      "color": "yellow",
+      "capacity": 4,
+      "direction": "right",
+      "row": 0,
+      "col": 4
+    },
+    {
+      "id": 4,
+      "color": "purple",
+      "capacity": 8,
+      "direction": "down",
+      "row": 1,
+      "col": 0
+    },
+    {
+      "id": 5,
+      "color": "purple",
+      "capacity": 8,
+      "direction": "down",
+      "row": 1,
+      "col": 7
+    },
+    {
+      "id": 6,
+      "color": "red",
+      "capacity": 6,
+      "direction": "left",
+      "row": 6,
+      "col": 5
+    },
+    {
+      "id": 7,
+      "color": "red",
+      "capacity": 6,
+      "direction": "right",
+      "row": 7,
+      "col": 0
+    }
+  ],
+  "queue": [
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "purple",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red"
+  ]
+}

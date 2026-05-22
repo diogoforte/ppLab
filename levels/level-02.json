@@ -1,0 +1,87 @@
+{
+  "id": "level-02",
+  "name": "Cross Traffic",
+  "rows": 6,
+  "cols": 6,
+  "platforms": 4,
+  "buses": [
+    {
+      "id": 1,
+      "color": "red",
+      "capacity": 4,
+      "direction": "right",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": 2,
+      "color": "blue",
+      "capacity": 6,
+      "direction": "right",
+      "row": 1,
+      "col": 0
+    },
+    {
+      "id": 3,
+      "color": "green",
+      "capacity": 4,
+      "direction": "down",
+      "row": 0,
+      "col": 5
+    },
+    {
+      "id": 4,
+      "color": "red",
+      "capacity": 4,
+      "direction": "left",
+      "row": 2,
+      "col": 4
+    },
+    {
+      "id": 5,
+      "color": "blue",
+      "capacity": 6,
+      "direction": "up",
+      "row": 3,
+      "col": 0
+    },
+    {
+      "id": 6,
+      "color": "green",
+      "capacity": 4,
+      "direction": "left",
+      "row": 5,
+      "col": 3
+    }
+  ],
+  "queue": [
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "green",
+    "green",
+    "green",
+    "green",
+    "green",
+    "green",
+    "green",
+    "green"
+  ]
+}

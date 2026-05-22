@@ -1,0 +1,59 @@
+{
+  "id": "level-01",
+  "name": "Warm Up",
+  "rows": 6,
+  "cols": 6,
+  "platforms": 4,
+  "buses": [
+    {
+      "id": 1,
+      "color": "red",
+      "capacity": 4,
+      "direction": "right",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": 2,
+      "color": "red",
+      "capacity": 4,
+      "direction": "right",
+      "row": 2,
+      "col": 0
+    },
+    {
+      "id": 3,
+      "color": "blue",
+      "capacity": 4,
+      "direction": "left",
+      "row": 4,
+      "col": 4
+    },
+    {
+      "id": 4,
+      "color": "blue",
+      "capacity": 4,
+      "direction": "left",
+      "row": 5,
+      "col": 4
+    }
+  ],
+  "queue": [
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue"
+  ]
+}

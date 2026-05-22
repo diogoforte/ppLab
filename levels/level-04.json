@@ -1,0 +1,139 @@
+{
+  "id": "level-04",
+  "name": "Rush Hour",
+  "rows": 8,
+  "cols": 8,
+  "platforms": 5,
+  "buses": [
+    {
+      "id": 1,
+      "color": "red",
+      "capacity": 4,
+      "direction": "right",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": 2,
+      "color": "blue",
+      "capacity": 4,
+      "direction": "right",
+      "row": 0,
+      "col": 2
+    },
+    {
+      "id": 3,
+      "color": "green",
+      "capacity": 4,
+      "direction": "right",
+      "row": 0,
+      "col": 4
+    },
+    {
+      "id": 4,
+      "color": "orange",
+      "capacity": 6,
+      "direction": "down",
+      "row": 1,
+      "col": 0
+    },
+    {
+      "id": 5,
+      "color": "cyan",
+      "capacity": 6,
+      "direction": "down",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "id": 6,
+      "color": "red",
+      "capacity": 4,
+      "direction": "left",
+      "row": 5,
+      "col": 6
+    },
+    {
+      "id": 7,
+      "color": "blue",
+      "capacity": 4,
+      "direction": "left",
+      "row": 6,
+      "col": 6
+    },
+    {
+      "id": 8,
+      "color": "green",
+      "capacity": 4,
+      "direction": "up",
+      "row": 5,
+      "col": 1
+    },
+    {
+      "id": 9,
+      "color": "orange",
+      "capacity": 6,
+      "direction": "up",
+      "row": 4,
+      "col": 2
+    },
+    {
+      "id": 10,
+      "color": "cyan",
+      "capacity": 6,
+      "direction": "left",
+      "row": 7,
+      "col": 5
+    }
+  ],
+  "queue": [
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "blue",
+    "green",
+    "green",
+    "green",
+    "green",
+    "green",
+    "green",
+    "green",
+    "green",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "orange",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan",
+    "cyan"
+  ]
+}
